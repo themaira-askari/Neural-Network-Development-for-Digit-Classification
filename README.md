@@ -1,0 +1,2 @@
+# Neural-Network-Development-for-Digit-Classification
+* Train an MNIST digit classifier using TensorFlow/Keras with 0-1 normalization, 784-feature flattening, and one-hot labels. Contrast identical architectures using ReLU vs. Sigmoid hidden layers to analyze convergence. * Plot Matplotlib accuracy/loss curves for both models. Deliver a clean script with summary explaining the performance differences.
